@@ -1,0 +1,95 @@
+{
+  "raceNumber": 1,
+  "distance": "1-1/8M",
+  "surface": "DIRT",
+  "raceClass": "MSW",
+  "headerRaw": "SAR Race1 1-1/8M DIRT MSW",
+  "entries": [
+    {
+      "postLabel": "1", "postPosition": 1, "isAlsoEligible": false,
+      "horseName": "Storming", "jockeyToday": "Ortiz, Jr., Irad", "trainer": null,
+      "notes": null, "isUnraced": true, "shapeBucket": null, "shapeFigure": null,
+      "pastLines": []
+    },
+    {
+      "postLabel": "2", "postPosition": 2, "isAlsoEligible": false,
+      "horseName": "Luz de Guia", "jockeyToday": "Davis, Katie", "trainer": null,
+      "notes": null, "isUnraced": false, "shapeBucket": 2, "shapeFigure": 23.30,
+      "pastLines": [
+        {"dateRaw": "08May26", "track": "GP6", "isTurf": false, "surfaceCondition": "ft", "distance": "1M", "raceClass": "MSW", "post": 4, "finishPos": 5, "beatenLengths": "2¼", "tgFigure": "24.36s", "equip": null, "jockey": "Vasquez, MiguelAngel", "lineRaw": "08May26 GP6 ft 1M MSW 4 5 2¼ 24.36s Vasquez, MiguelAngel"},
+        {"dateRaw": "27Mar26", "track": "GP8", "isTurf": false, "surfaceCondition": "ft", "distance": "7", "raceClass": "MOC", "post": 1, "finishPos": 6, "beatenLengths": "5", "tgFigure": "23.13s", "equip": null, "jockey": "Zayas, EdgardJ.", "lineRaw": "27Mar26 GP8 ft 7 MOC 1 6 5 23.13s Zayas, EdgardJ."},
+        {"dateRaw": "01Mar26", "track": "GP4", "isTurf": false, "surfaceCondition": "ft", "distance": "7", "raceClass": "MSW", "post": 3, "finishPos": 2, "beatenLengths": "½", "tgFigure": "22.42s", "equip": null, "jockey": "Zayas, EdgardJ.", "lineRaw": "01Mar26 GP4 ft 7 MSW 3 2 ½ 22.42s Zayas, EdgardJ."},
+        {"dateRaw": "30Jan26", "track": "GP3", "isTurf": false, "surfaceCondition": "ft", "distance": "7", "raceClass": "MOC", "post": 1, "finishPos": 2, "beatenLengths": "½", "tgFigure": "23.21s", "equip": null, "jockey": "Davis, Katie", "lineRaw": "30Jan26 GP3 ft 7 MOC 1 2 ½ 23.21s Davis, Katie"},
+        {"dateRaw": "19Jun25", "track": "GP4", "isTurf": false, "surfaceCondition": "ft", "distance": "7", "raceClass": "MSW", "post": 1, "finishPos": 6, "beatenLengths": "5", "tgFigure": "23.28s", "equip": "bl", "jockey": "Vasquez, MiguelAngel", "lineRaw": "19Jun25 GP4 ft 7 MSW 1 6 5 23.28s bl Vasquez, MiguelAngel"},
+        {"dateRaw": "17May25", "track": "GP6", "isTurf": false, "surfaceCondition": "ft", "distance": "6", "raceClass": "MSW", "post": 3, "finishPos": 5, "beatenLengths": "2½", "tgFigure": "22.54s", "equip": null, "jockey": "Vasquez, MiguelAngel", "lineRaw": "17May25 GP6 ft 6 MSW 3 5 2½ 22.54s Vasquez, MiguelAngel"},
+        {"dateRaw": "19Apr25", "track": "GP8", "isTurf": false, "surfaceCondition": "ft", "distance": "6-1/2", "raceClass": "MSW", "post": 7, "finishPos": 4, "beatenLengths": "½", "tgFigure": "23.03s", "equip": null, "jockey": "Gonzalez, Edwin", "lineRaw": "19Apr25 GP8 ft 6-1/2 MSW 7 4 ½ 23.03s Gonzalez, Edwin"}
+      ]
+    },
+    {
+      "postLabel": "3", "postPosition": 3, "isAlsoEligible": false,
+      "horseName": "Commerce", "jockeyToday": "Alvarado, Junior", "trainer": null,
+      "notes": "One run", "isUnraced": false, "shapeBucket": 8, "shapeFigure": 24.03,
+      "pastLines": [
+        {"dateRaw": "19Apr26", "track": "KEE4", "isTurf": false, "surfaceCondition": "ft", "distance": "1-1/16", "raceClass": "MSW", "post": 4, "finishPos": 5, "beatenLengths": "4½", "tgFigure": "24.03s", "equip": "bl", "jockey": "Alvarado, Junior", "lineRaw": "19Apr26 KEE4 ft 1-1/16 MSW 4 5 4½ 24.03s bl Alvarado, Junior"}
+      ]
+    },
+    {
+      "postLabel": "4", "postPosition": 4, "isAlsoEligible": false,
+      "horseName": "Battle", "jockeyToday": "Carmouche, Kendrick", "trainer": null,
+      "notes": null, "isUnraced": true, "shapeBucket": null, "shapeFigure": null,
+      "pastLines": []
+    },
+    {
+      "postLabel": "5", "postPosition": 5, "isAlsoEligible": false,
+      "horseName": "Sorrentino", "jockeyToday": "Velazquez, John R.", "trainer": null,
+      "notes": "One run", "isUnraced": false, "shapeBucket": 8, "shapeFigure": 24.03,
+      "pastLines": [
+        {"dateRaw": "28Mar26", "track": "GP2", "isTurf": false, "surfaceCondition": "ft", "distance": "1M", "raceClass": "MSW", "post": 1, "finishPos": 6, "beatenLengths": "4¼", "tgFigure": "24.03s", "equip": null, "jockey": "Velazquez, JohnR.", "lineRaw": "28Mar26 GP2 ft 1M MSW 1 6 4¼ 24.03s Velazquez, JohnR."}
+      ]
+    },
+    {
+      "postLabel": "6", "postPosition": 6, "isAlsoEligible": false,
+      "horseName": "Copious", "jockeyToday": "Santana, Jr., Ricardo", "trainer": null,
+      "notes": "bl off", "isUnraced": false, "shapeBucket": 6, "shapeFigure": 23.83,
+      "pastLines": [
+        {"dateRaw": "12Apr26", "track": "AQU1", "isTurf": false, "surfaceCondition": "ft", "distance": "1M", "raceClass": "MSW", "post": 3, "finishPos": 1, "beatenLengths": "1", "tgFigure": "23.63s", "equip": "bl", "jockey": "Carmouche, Kendrick", "lineRaw": "12Apr26 AQU1 ft 1M MSW 3 1 1 23.63s bl Carmouche, Kendrick"},
+        {"dateRaw": "04Feb26", "track": "AQU1", "isTurf": false, "surfaceCondition": "ft", "distance": "7", "raceClass": "MCL", "post": 2, "finishPos": 7, "beatenLengths": "4¼", "tgFigure": "24.47s", "equip": "bl", "jockey": "Civaci, Sahin", "lineRaw": "04Feb26 AQU1 ft 7 MCL 2 7 4¼ 24.47s bl Civaci, Sahin"},
+        {"dateRaw": "02Jan26", "track": "AQU4", "isTurf": false, "surfaceCondition": "ft", "distance": "6", "raceClass": "MSW", "post": 1, "finishPos": 4, "beatenLengths": "1¼", "tgFigure": "23.39s", "equip": null, "jockey": "Civaci, Sahin", "lineRaw": "02Jan26 AQU4 ft 6 MSW 1 4 1¼ 23.39s Civaci, Sahin"},
+        {"dateRaw": "01Nov25", "track": "AQU6", "isTurf": false, "surfaceCondition": "ft", "distance": "1M", "raceClass": "MSW", "post": 8, "finishPos": 5, "beatenLengths": "4", "tgFigure": "23.00s", "equip": null, "jockey": "Civaci, Sahin", "lineRaw": "01Nov25 AQU6 ft 1M MSW 8 5 4 23.00s Civaci, Sahin"},
+        {"dateRaw": "03Oct25", "track": "AQU3", "isTurf": false, "surfaceCondition": "ft", "distance": "1M", "raceClass": "MSW", "post": 6, "finishPos": 3, "beatenLengths": "½", "tgFigure": "22.37s", "equip": null, "jockey": "Alvarado, Junior", "lineRaw": "03Oct25 AQU3 ft 1M MSW 6 3 ½ 22.37s Alvarado, Junior"},
+        {"dateRaw": "07Jun25", "track": "SAR2", "isTurf": false, "surfaceCondition": "sy", "distance": "7", "raceClass": "MSW", "post": 4, "finishPos": 6, "beatenLengths": "4½", "tgFigure": "23.39s", "equip": null, "jockey": "Lezcano, Jose", "lineRaw": "07Jun25 SAR2 sy 7 MSW 4 6 4½ 23.39s Lezcano, Jose"}
+      ]
+    },
+    {
+      "postLabel": "7", "postPosition": 7, "isAlsoEligible": false,
+      "horseName": "Mr. Willian", "jockeyToday": "Ortiz, Jose L.", "trainer": null,
+      "notes": null, "isUnraced": false, "shapeBucket": 6, "shapeFigure": 23.87,
+      "pastLines": [
+        {"dateRaw": "08May26", "track": "GP1", "isTurf": true, "surfaceCondition": "fm", "distance": "7-1/2", "raceClass": "MSW", "post": 5, "finishPos": 4, "beatenLengths": "3", "tgFigure": "23.70s", "equip": "bl", "jockey": "Reyes, Leonel", "lineRaw": "08May26 GP1 T fm 7-1/2 MSW 5 4 3 23.70s bl Reyes, Leonel"},
+        {"dateRaw": "22Feb26", "track": "GP1", "isTurf": true, "surfaceCondition": "fm", "distance": "7-1/2", "raceClass": "MSW", "post": 1, "finishPos": 8, "beatenLengths": "7¾", "tgFigure": "24.03s", "equip": "bl", "jockey": "Gaffalione, Tyler", "lineRaw": "22Feb26 GP1 T fm 7-1/2 MSW 1 8 7¾ 24.03s bl Gaffalione, Tyler"}
+      ]
+    },
+    {
+      "postLabel": "8", "postPosition": 8, "isAlsoEligible": false,
+      "horseName": "Hadrian’s Wall", "jockeyToday": "Prat, Flavien", "trainer": null,
+      "notes": null, "isUnraced": false, "shapeBucket": 6, "shapeFigure": 23.82,
+      "pastLines": [
+        {"dateRaw": "31Dec25", "track": "AQU5", "isTurf": false, "surfaceCondition": "ft", "distance": "1-1/8", "raceClass": "MSW", "post": 2, "finishPos": 3, "beatenLengths": "1½", "tgFigure": "24.16s", "equip": null, "jockey": "Franco, Manuel", "lineRaw": "31Dec25 AQU5 ft 1-1/8 MSW 2 3 1½ 24.16s Franco, Manuel"},
+        {"dateRaw": "02Nov25", "track": "AQU2", "isTurf": false, "surfaceCondition": "ft", "distance": "1M", "raceClass": "MSW", "post": 3, "finishPos": 4, "beatenLengths": "½", "tgFigure": "23.47s", "equip": null, "jockey": "Franco, Manuel", "lineRaw": "02Nov25 AQU2 ft 1M MSW 3 4 ½ 23.47s Franco, Manuel"}
+      ]
+    },
+    {
+      "postLabel": "9", "postPosition": 9, "isAlsoEligible": false,
+      "horseName": "Dark Assault", "jockeyToday": "Franco, Manuel", "trainer": null,
+      "notes": null, "isUnraced": false, "shapeBucket": 1, "shapeFigure": 22.71,
+      "pastLines": [
+        {"dateRaw": "14May26", "track": "AQU4", "isTurf": false, "surfaceCondition": "ft", "distance": "1M", "raceClass": "MSW", "post": 3, "finishPos": 2, "beatenLengths": "½", "tgFigure": "23.21s", "equip": null, "jockey": "Franco, Manuel", "lineRaw": "14May26 AQU4 ft 1M MSW 3 2 ½ 23.21s Franco, Manuel"},
+        {"dateRaw": "28Feb26", "track": "GP2", "isTurf": false, "surfaceCondition": "ft", "distance": "6", "raceClass": "MSW", "post": 3, "finishPos": 5, "beatenLengths": "1½", "tgFigure": "22.41s", "equip": "bl", "jockey": "Prat, Flavien", "lineRaw": "28Feb26 GP2 ft 6 MSW 3 5 1½ 22.41s bl Prat, Flavien"},
+        {"dateRaw": "22Nov25", "track": "AQU6", "isTurf": false, "surfaceCondition": "my", "distance": "6-1/2", "raceClass": "MSW", "post": 9, "finishPos": 3, "beatenLengths": "½", "tgFigure": "22.51s", "equip": "bl", "jockey": "Rosario, Joel", "lineRaw": "22Nov25 AQU6 my 6-1/2 MSW 9 3 ½ 22.51s bl Rosario, Joel"},
+        {"dateRaw": "26Oct25", "track": "AQU3", "isTurf": false, "surfaceCondition": "ft", "distance": "6-1/2", "raceClass": "MSW", "post": 4, "finishPos": 3, "beatenLengths": "½", "tgFigure": "22.43s", "equip": "bl", "jockey": "Marin, Samuel", "lineRaw": "26Oct25 AQU3 ft 6-1/2 MSW 4 3 ½ 22.43s bl Marin, Samuel"},
+        {"dateRaw": "04Oct25", "track": "AQU10", "isTurf": false, "surfaceCondition": "ft", "distance": "6", "raceClass": "MSW", "post": 1, "finishPos": 1, "beatenLengths": "1", "tgFigure": "22.72s", "equip": "bl", "jockey": "Marin, Samuel", "lineRaw": "04Oct25 AQU10 ft 6 MSW 1 1 1 22.72s bl Marin, Samuel"},
+        {"dateRaw": "23Aug25", "track": "SAR6", "isTurf": false, "surfaceCondition": "ft", "distance": "6", "raceClass": "MSW", "post": 3, "finishPos": 5, "beatenLengths": "2¼", "tgFigure": "23.18s", "equip": null, "jockey": "Rosario, Joel", "lineRaw": "23Aug25 SAR6 ft 6 MSW 3 5 2¼ 23.18s Rosario, Joel"}
+      ]
+    }
+  ]
+}
