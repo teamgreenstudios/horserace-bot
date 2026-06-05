@@ -21,7 +21,7 @@ export interface CardInfo {
 
 export async function getActiveCard(): Promise<CardInfo | null> {
   const { rows } = await getPool().query<CardInfo>(
-    `select id, track, race_date, source_title, page_count
+    `select id, track, race_date::text as race_date, source_title, page_count
      from public.race_cards order by ingested_at desc limit 1`,
   );
   return rows[0] ?? null;
