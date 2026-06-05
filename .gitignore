@@ -30,6 +30,10 @@ env.download
 
 # local dev scratch
 /_smoke.ts
+/_shot.mjs
+/_demo.mjs
+/ui-preview.png
+/ui-demo.png
 
 # typescript
 *.tsbuildinfo
@@ -41,3 +45,7 @@ next-env.d.ts
 # python (ingest converter tooling)
 __pycache__/
 *.pyc
+/ingest/_*.py
+
+# redundant second clone of this same repo (the project root IS horserace-bot)
+/horserace-bot/

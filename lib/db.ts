@@ -1,3 +1,4 @@
+import "./server-env";
 import { Pool } from "pg";
 
 /**

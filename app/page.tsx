@@ -16,12 +16,12 @@ export default async function Home() {
   }
 
   return (
-    <main className="mx-auto max-w-3xl px-4 py-4">
+    <main className="mx-auto flex h-screen max-w-3xl flex-col px-4 py-4">
       <header className="mb-3">
         <h1 className="text-xl font-semibold">🐎 Horserace Bot</h1>
         <p className="text-sm text-[color:var(--muted)]">
           {card
-            ? `${card.source_title ?? card.track}${card.race_date ? ` — ${card.race_date}` : ""} · ${races.length} races`
+            ? `${card.source_title ?? card.track} · ${races.length} races`
             : "Chat with Thoro-Graph race-card data."}
         </p>
       </header>

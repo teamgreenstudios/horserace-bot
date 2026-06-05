@@ -1,6 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import type { RaceRow } from "@/lib/queries";
 
 interface Msg {
@@ -99,7 +101,7 @@ export default function Chat({ races }: { races: RaceRow[] }) {
   }
 
   return (
-    <div className="flex h-[calc(100vh-2rem)] flex-col gap-3">
+    <div className="flex min-h-0 flex-1 flex-col gap-3">
       {/* Race selector */}
       <div className="flex items-center gap-3">
         <label htmlFor="race" className="text-sm text-[color:var(--muted)]">
@@ -141,23 +143,29 @@ export default function Chat({ races }: { races: RaceRow[] }) {
             </div>
           </div>
         )}
-        {messages.map((m, i) => (
-          <div key={i} className={m.role === "user" ? "text-right" : ""}>
-            <div
-              className={
-                m.role === "user"
-                  ? "inline-block rounded-lg bg-[color:var(--accent)] px-3 py-2 text-left text-sm text-white"
-                  : "inline-block max-w-full whitespace-pre-wrap rounded-lg bg-[color:var(--background)] px-3 py-2 text-sm leading-relaxed"
-              }
-            >
-              {m.content || (
-                <span className="text-[color:var(--muted)]">
-                  {toolStatus ? `🔧 ${toolStatus}…` : "…"}
-                </span>
-              )}
+        {messages.map((m, i) =>
+          m.role === "user" ? (
+            <div key={i} className="text-right">
+              <div className="inline-block rounded-lg bg-[color:var(--accent)] px-3 py-2 text-left text-sm text-white">
+                {m.content}
+              </div>
             </div>
-          </div>
-        ))}
+          ) : (
+            <div key={i}>
+              <div className="inline-block max-w-full rounded-lg bg-[color:var(--background)] px-3 py-2 text-sm leading-relaxed">
+                {m.content ? (
+                  <div className="prose prose-invert prose-sm max-w-none prose-headings:mb-1 prose-headings:mt-3 prose-p:my-1.5 prose-table:my-2 prose-th:px-2 prose-td:px-2">
+                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{m.content}</ReactMarkdown>
+                  </div>
+                ) : (
+                  <span className="text-[color:var(--muted)]">
+                    {toolStatus ? `🔧 ${toolStatus}…` : "…"}
+                  </span>
+                )}
+              </div>
+            </div>
+          ),
+        )}
       </div>
 
       {/* Input */}
