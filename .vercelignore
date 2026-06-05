@@ -1,0 +1,8 @@
+# Excluded from the Vercel upload — not used by the Next.js app at build or runtime.
+.claude/
+horserace-bot/
+data/
+ingest/
+supabase/
+__pycache__/
+*.log
